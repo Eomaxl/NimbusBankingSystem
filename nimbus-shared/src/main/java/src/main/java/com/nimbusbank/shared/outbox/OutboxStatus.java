@@ -1,0 +1,7 @@
+package com.nimbusbank.shared.outbox;
+
+public enum OutboxStatus {
+    PENDING,
+    PUBLISHED,
+    FAILED
+}

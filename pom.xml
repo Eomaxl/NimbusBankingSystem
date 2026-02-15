@@ -68,6 +68,15 @@
         <module>statement-service</module>
         <module>audit-service</module>
         <module>gateway-service</module>
+        <module>account-service</module>
+        <module>nimbus-shared</module>
+        <module>audit-service</module>
+        <module>gateway-service</module>
+        <module>identity-service</module>
+        <module>notification-service</module>
+        <module>payment-service</module>
+        <module>risk-service</module>
+        <module>statement-service</module>
     </modules>
 
     <dependencyManagement>

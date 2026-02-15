@@ -1,7 +1,8 @@
-pacakge com.nimbusbank.shared.event;
+package com.nimbusbank.shared.event;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
+import com.nimbusbank.shared.event.DomainEvent;
 
 public record AccounCreated(
         UUID eventId,

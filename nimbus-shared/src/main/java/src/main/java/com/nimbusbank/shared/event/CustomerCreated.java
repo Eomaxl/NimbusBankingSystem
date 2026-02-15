@@ -2,6 +2,7 @@ pacakge com.nimbusbank.shared.event;
 
 import java.util.UUID;
 import java.time.LocalDateTime;
+import com.nimbusbank.shared.event.DomainEvent;
 
 public record CustomerCreated (
         UUID eventId,

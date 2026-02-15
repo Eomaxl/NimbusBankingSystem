@@ -3,6 +3,7 @@ pacakge com.nimbusbank.shared.event;
 import java.util.UUID;
 import java.time.LocalDateTime;
 import java.math.BigDecimal;
+import com.nimbusbank.shared.event.DomainEvent;
 
 public record BalanceUpdated(
         UUID eventId,

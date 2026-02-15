@@ -1,5 +1,4 @@
-pacakge com.nimbusbank.shared.exception;
-
+package src.main.java.com.nimbusbank.shared.exception;
 
 public class NimbusBankException extends RuntimeException {
     private final String errorCode;

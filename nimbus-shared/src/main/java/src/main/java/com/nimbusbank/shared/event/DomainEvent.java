@@ -1,5 +1,6 @@
-pacakge com.nimbusbank.shared.event;
+package com.nimbusbank.shared.event;
 
+import java.time.LocalDateTime;
 import java.util.LocalDateTime;
 import java.util.UUID;
 

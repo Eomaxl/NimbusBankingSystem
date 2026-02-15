@@ -1,7 +1,8 @@
-
+package com.nimbusbank.shared.outbox;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
+import com.nimbusbank.shared.outbox.OutboxStatus;
 
 public class OutboxEvent {
     private UUID id;

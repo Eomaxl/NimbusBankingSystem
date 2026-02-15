@@ -1,4 +1,4 @@
-package com.nimbusbank.shared.util;
+package src.main.java.com.nimbusbank.shared.util;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
